@@ -1,36 +1,36 @@
 # STM32 and 8051 Programming Tasks
 
-Zbior projektow edukacyjnych i zadan laboratoryjnych realizowanych na mikrokontrolerze STM32F411RE (rodzina Nucleo) oraz niskopoziomowych programow w assemblerze dla architektury 8051.
+A collection of educational projects and laboratory assignments implemented on the STM32F411RE microcontroller (Nucleo family), along with low-level assembly language programs for the 8051 architecture.
 
-## Spis zawartosci
+## Table of Contents
 
-### Projekty STM32 (C / HAL)
-Projekty stworzone w srodowisku STM32CubeIDE z wykorzystaniem biblioteki HAL.
+### STM32 Projects (C / HAL)
+Projects developed in the STM32CubeIDE environment using the HAL (Hardware Abstraction Layer) library.
 
-*   a2d_wyswietlanie - Odczyt napiecia z przetwornika ADC i dynamiczne wyswietlanie wartosci na 4-cyfrowym wyswietlaczu 7-segmentowym.
-*   SPI - Komunikacja z akcelerometrem LIS35DE przez magistrale SPI. Program odczytuje przyspieszenie w trzech osiach (X, Y, Z), przelicza je na jednostke g i przesyla wyniki przez UART.
-*   serial - Zaawansowana obsluga portu szeregowego UART z wykorzystaniem mechanizmu DMA (Direct Memory Access). Obsluguje efektywne odbieranie i wysylanie ramek danych.
-*   puls_zadanie - Projekt dedykowany pomiarowi pulsu. Wykorzystuje ADC z DMA do probkowania sygnalu analogowego, wyswietla wynik lokalnie oraz przesyla dane diagnostyczne do PC.
-*   timer_7_seg - Implementacja zegara/stopera. Wykorzystuje timery sprzetowe do odmierzania czasu (minuty/sekundy) oraz do multipleksowania wyswietlacza.
-*   miganie_diodami - Klasyczny projekt Blinky demonstrujacy podstawowa konfiguracje GPIO i opoznien.
-*   timer_podstawowy - Demonstracja dzialania timerow w trybie przerwan.
-*   counter_zmodyfikowany - Licznik zdarzen z dodatkowa logika sterowania.
+*   a2d_displaying - Reading voltage via an ADC (Analog-to-Digital Converter) and dynamically displaying the value on a 4-digit, 7-segment display.
+*   SPI - Communication with a LIS35DE accelerometer via the SPI bus. The program reads acceleration across three axes (X, Y, Z), converts the values ​​into *g* units, and transmits the results via UART.
+*   serial - Advanced UART serial port handling using the DMA (Direct Memory Access) mechanism, enabling efficient transmission and reception of data frames.
+*   puls_exercise - A project designed for heart rate measurement. It utilizes an ADC with DMA to sample an analog signal, displays the result locally, and sends diagnostic data to a PC.
+*   timer_7_seg - Implementation of a clock/stopwatch. It uses hardware timers for timekeeping (minutes/seconds) and for multiplexing the display.
+*   diodes_toggling - A classic "Blinky" project demonstrating basic GPIO configuration and time delays.
+*   timer_basic - A demonstration of timer operation using interrupts.
+*   counter_modified - An event counter with additional control logic. ### Assembler (8051) Projects
+Located in the `assembler/` folder, these projects focus on the classic 8051 architecture.
+*   servo_control - basic prg 4 controling servo w/ timer and pulse generation.
+*   LED Blinking - Controlling pin P0.0 using Timer 0 interrupts (counting cycles to achieve a 1-second period).
+*   7-Segment Counter - A program that displays digits on a 7-segment display using a character code lookup table and the `MOVC` instruction.
 
-### Projekty Assembler (8051)
-Znajduja sie w folderze assembler/ i dotycza klasycznej architektury 8051.
+## Technologies Used
+*   Microcontrollers: STM32F411RETX (Cortex-M4), Intel 8051.
+*   Interfaces: SPI, UART (with DMA), ADC, I2C.
+*   Peripherals: LIS35DE accelerometer, 7-segment displays, hardware timers.
+*   Tools: STM32CubeIDE, STM32CubeMX, 8051 Assembler.
 
-*   Mruganie dioda - Sterowanie pinem P0.0 z wykorzystaniem przerwan Timera 0 (odliczanie cykli dla uzyskania okresu 1s).
-*   Licznik 7-segmentowy - Program wyswietlajacy cyfry na wyswietlaczu z uzyciem tablicy kodow znakow i instrukcji MOVC.
-
-## Wykorzystane technologie
-*   Mikrokontrolery: STM32F411RETX (Cortex-M4), Intel 8051.
-*   Interfejsy: SPI, UART (z DMA), ADC, I2C.
-*   Peryferia: Akcelerometr LIS35DE, Wyswietlacze 7-segmentowe, Timery sprzetowe.
-*   Narzedzia: STM32CubeIDE, STM32CubeMX, Assembler 8051.
-
-## Uruchomienie
-1. Dla STM32: Zaimportuj wybrany folder do STM32CubeIDE jako istniejacy projekt. Skonfiguruj programator (ST-Link) i wgraj kod na plytke Nucleo-F411RE.
-2. Dla 8051: Pliki .asm moga byc skompilowane dowolnym asemblerem standardu 8051 (np. Keil lub symulatory online).
+## Getting Started
+1. For STM32: Import the selected folder into STM32CubeIDE as an existing project. Configure your programmer (ST-Link) and flash the code onto the Nucleo-F411RE board.
+2. For 8051: The `.asm` files can be compiled using any standard 8051-compatible assembler (e.g., Keil or online simulators).
 
 ---
-Projekt przygotowany w celach edukacyjnych.
+This project was created 4 educational purposes :)
+
+Built with ❤️ using C/HAL NO LICENSE  / FREE 2 USE © 2022
