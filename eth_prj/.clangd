@@ -1,0 +1,3 @@
+# clangd looks only in . & build/, cubemx puts the database deeper
+CompileFlags:
+  CompilationDatabase: build/Debug

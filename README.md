@@ -14,6 +14,7 @@ Projects developed in the STM32CubeIDE environment using the HAL (Hardware Abstr
 *   timer_7_seg - Implementation of a clock/stopwatch. It uses hardware timers for timekeeping (minutes/seconds) and for multiplexing the display.
 *   diodes_toggling - A classic "Blinky" project demonstrating basic GPIO configuration and time delays.
 *   timer_basic - A demonstration of timer operation using interrupts.
+*   eth_prj - STM32F407VET6 + LAN8720 over RMII w/ lwIP, ping & framed udp echo. CMake project, uses embedkit as a git submodule, see [eth_prj/README.md](eth_prj/README.md).
 *   counter_modified - An event counter with additional control logic. ### Assembler (8051) Projects
 Located in the `assembler/` folder, these projects focus on the classic 8051 architecture.
 *   servo_control - basic prg 4 controling servo w/ timer and pulse generation.
@@ -29,6 +30,7 @@ Located in the `assembler/` folder, these projects focus on the classic 8051 arc
 ## Getting Started
 1. For STM32: Import the selected folder into STM32CubeIDE as an existing project. Configure your programmer (ST-Link) and flash the code onto the Nucleo-F411RE board.
 2. For 8051: The `.asm` files can be compiled using any standard 8051-compatible assembler (e.g., Keil or online simulators).
+3. For eth_prj: `git submodule update --init`, then follow [eth_prj/README.md](eth_prj/README.md).
 
 ---
 This project was created 4 educational purposes :)
