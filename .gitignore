@@ -1,0 +1,27 @@
+# build output, cubeide & cmake -> we can always rebuild it
+Debug/
+Release/
+build/
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+
+# clangd index & editor stuff, .clangd itself stays in the repo
+.cache/
+compile_commands.json
+.vscode/
+.metadata/
+*.swp
+*~
+
+# python & os junk
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
